@@ -120,8 +120,8 @@
       <div class="grid">
         <div class="card"><h3>Remembers</h3><p>A daily journal sealed into a hash chain. If anyone rewrites the past, the chain breaks and the Brain can tell.</p></div>
         <div class="card"><h3>Feels and budgets</h3><p>It has a mood and a daily token budget that works like energy. Spend it all and it gets tired and rests until midnight.</p></div>
-        <div class="card"><h3>Watches your stack</h3><p>A nightly Docker check, plus a live container watcher. It notices when something is unhealthy, and when it heals by itself.</p></div>
-        <div class="card"><h3>Repairs, carefully</h3><p>It may restart a short, pre-approved list of containers a limited number of times. Anything else, it only proposes.</p></div>
+        <div class="card"><h3>Watches your stack</h3><p>A nightly Docker check, plus a live container watcher that sends alerts to its owner. A container that is wobbling but usually heals is left alone for its usual healing time before anyone is pinged.</p></div>
+        <div class="card"><h3>Repairs, carefully</h3><p>It may restart a short, pre-approved list of containers a limited number of times. Anything else, it only proposes. It also holds off when the laptop itself is squeezed for memory, or when several things look broken at once.</p></div>
         <div class="card"><h3>Learns, slowly</h3><p>Real incidents become lessons. A lesson only earns trust through checked wins, never by itself. Today's lessons are advice-only.</p></div>
         <div class="card"><h3>Protects itself</h3><p>Verified daily backups (even onto USB sticks), a dead-man's switch that notices if it goes silent, and a one-tap PANIC halt.</p></div>
         <div class="card"><h3>Talks to its owner</h3><p>A phone-friendly dashboard with focus, readable and high-contrast modes, a chat that answers only from its own records, and a weekly report card.</p></div>
@@ -184,7 +184,7 @@
         <div class="stat"><b>12</b><span>containers watched</span></div>
         <div class="stat"><b>shadow</b><span>autonomy level today</span></div>
       </div>
-      <p class="caption" style="margin-top:10px">Counts as of November 2026.</p>
+      <p class="caption" style="margin-top:10px">Counts as of 2 December 2026.</p>
     </section>
 
     <section aria-labelledby="honest">
@@ -194,7 +194,7 @@
         <ul>
           <li>It has not been given the power to act alone yet. The week of shadow-mode evidence is being reviewed before that decision.</li>
           <li>Containers that wobble usually heal on their own. The Brain now keeps "wait before restarting" advice instead of rushing in.</li>
-          <li>One known open puzzle: a helper process on the laptop is sometimes stopped by Windows and restarts itself within minutes. The cause is still unconfirmed.</li>
+          <li>A helper process on the laptop used to be stopped by Windows now and then. A black-box recorder now logs what happens, and it has not seen an unexplained stop in 11 days. One early stop from before the recorder stays unexplained.</li>
         </ul>
       </div>
     </section>
